@@ -1,6 +1,6 @@
 # 🚗 PakWheels Car Price Predictor
 
-A Data Science mini project (CS4048) that predicts the asking price of used cars in Pakistan using PakWheels data.
+A Data Science mini project that predicts the asking price of used cars in Pakistan using PakWheels data.
 
 ---
 
