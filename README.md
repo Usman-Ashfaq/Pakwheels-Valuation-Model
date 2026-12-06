@@ -134,3 +134,7 @@ So the score is stable, not a lucky split.
 1. Install the libraries:
    ```bash
    pip install numpy pandas matplotlib seaborn scikit-learn
+2. Put pakwheels.csv in the same folder as the notebook.
+3. Open and run:
+   jupyter notebook "Pakwheels car predictor.ipynb"
+4.Run all cells top to bottom. The notebook creates the figs/ folder, model_comparison.csv and results.json automatically.
